@@ -1,0 +1,15 @@
+# Lenovo LogoDiy Portable | 联想小新开机 Logo 定制
+
+> Windows launcher for the Lenovo LogoDiy plugin. Opens a Chinese GUI without installing PC Manager. 联想电脑管家开机画面定制独立启动器。
+
+## Reference
+- [English](README.en.md)
+- [中文说明](README.md)
+- [Machine-readable test evidence](compatibility.json)
+- [Dependency download and SHA-256](Prepare.cs)
+- [Launcher and file integrity checks](Launcher.cs)
+
+## Operation
+Prepare.cmd builds locally without elevation. Portable/OpenLogo.exe requires administrator approval. The vendor window may mount EFI. Applying a logo changes firmware settings and can replace prior files. Ask the owner before applying, restoring or rebooting. No unattended write interface is provided.
+自定义添加 = Add image. 确定 = Apply. 恢复默认画面 = Restore default. 取消 = Cancel.
+Report support only for observed firmware and distinguish GUI launch from post-reboot verification. Do not collect recovery keys or serial numbers. Never advise bypassing security protections or checksum failures.

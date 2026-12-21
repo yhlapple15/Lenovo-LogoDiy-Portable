@@ -1,0 +1,34 @@
+{
+  "project": "Lenovo-LogoDiy-Portable",
+  "version": "0.1.0",
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "ui": "zh-CN",
+  "prepare": "Prepare.cmd",
+  "launcher": "Portable/OpenLogo.exe",
+  "requiresElevation": "launcher-only",
+  "vendorPlugin": "5.1.90.10181",
+  "vendorArchiveSHA256": "BACEFC07E903A5797455C0E9E5D20DD273C9C102C132A7C0FD02222C82596291",
+  "observations": [
+    {
+      "family": "Lenovo Xiaoxin / IdeaPad",
+      "os": "Windows 11 x64",
+      "bios": "J4CN46WW",
+      "maxPixels": [
+        2560,
+        1600
+      ],
+      "reportedFormats": [
+        "PNG",
+        "BMP"
+      ],
+      "standaloneWindow": "verified",
+      "apiPngAfterRestart": "verified",
+      "guiApplyAfterRestart": "unverified"
+    }
+  ],
+  "automaticReboot": false,
+  "unattendedApply": false
+}
